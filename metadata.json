@@ -1,0 +1,5 @@
+{
+  "name": "AI 감성 배경화면 생성기",
+  "description": "당신의 텍스트를 고화질 모바일 배경화면으로 만들어주는 AI 웹 앱입니다. 다양한 스타일과 비율을 지원합니다.",
+  "requestFramePermissions": []
+}
